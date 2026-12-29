@@ -40,7 +40,7 @@ pub enum LogLevel {
     Debug,
 }
 
-/// cli parser
+/// Aolwas Data Tools: CLI to preview and query tabular data formats
 #[derive(Parser)]
 #[command(name = "adt")]
 #[command(author, version, about, long_about = None)]
